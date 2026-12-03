@@ -61,3 +61,7 @@ Measured on an **STM32 NUCLEO-L4R5ZI** board (ARM Cortex-M4F @ 120 MHz, UCI-HAR 
 ```
 
 Full code and reproducibility artifacts will be released here upon acceptance.
+
+## Acknowledgments
+
+We gratefully acknowledge the creators and maintainers of the WHAR benchmark datasets (`whar-datasets`) and **WHAR Arena** (`whar-arena`), as well as the authors of the 18 public HAR datasets, for providing the standardised dataset parsers, evaluation protocol, and open-source baseline benchmarks used in this work.
