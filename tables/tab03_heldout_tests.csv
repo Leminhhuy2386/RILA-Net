@@ -1,0 +1,11 @@
+family,contrast,mean,ci_lo,ci_hi,won,lost,n,wilcoxon_p,criterion,criterion_met
+Primary (analysis 1),RILA-Net − S4D (3 seeds),4.53,1.40,7.65,7,1,8,0.016,lower bound > 0,yes
+Secondary,RILA-Net − RecurrenceNet (3 seeds),3.02,0.81,5.23,8,0,8,0.008,,
+Secondary,RN + statistics − S4D (3 seeds),3.57,-0.13,7.27,6,2,8,0.078,,
+Secondary,RecurrenceNet − S4D (3 seeds),1.51,-1.37,4.38,5,3,8,0.312,,
+"Analysis 2 (non-inferiority, margin 1)",RILA-Net (seed 0) − TinyHAR†,-0.17,-3.76,3.41,4,4,8,0.945,lower bound > −1,no
+"Analysis 2 (non-inferiority, margin 1)",RILA-Net (seed 0) − CNN-HAR†,0.60,-1.68,2.88,5,3,8,0.742,lower bound > −1,no
+"Analysis 2 (non-inferiority, margin 1)",RILA-Net (seed 0) − Triple-Cross-Attn†,0.34,-2.83,3.50,4,4,8,0.945,lower bound > −1,no
+"Analysis 2 (reported, no criterion)",RILA-Net (seed 0) − DynamicWHAR†,-1.22,-5.21,2.76,3,5,8,0.461,,
+"Analysis 2 (reported, no criterion)",RILA-Net (seed 0) − Random Forest†,-0.79,-9.52,7.93,3,5,8,0.742,,
+Secondary (includes development data),"RILA-Net − S4D, all 18 datasets (3 seeds)",3.80,2.00,5.60,15,3,18,0.000,,

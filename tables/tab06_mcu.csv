@@ -1,0 +1,10 @@
+model,build,precision,ms_per_window,ms_per_sample,ms_after_last_sample,flash_kb,ram_kb,argmax_agreement_pct,windows_compared,compared_with
+RILA-Net,C kernel,INT8,210.6,1.37,6.24,44.9,21.3,100.0,868,PyTorch
+RILA-Net,C kernel,FP32,271.2,1.77,6.63,115.4,20.9,100.0,868,PyTorch
+RN + statistics,C kernel,INT8,206.8,1.37,1.52,36.1,10.9,99.7,868,PyTorch
+RecurrenceNet,C kernel,INT8,205.5,1.37,1.43,33.3,10.8,100.0,868,PyTorch
+RILA-Net,ST Edge AI,INT8,428.6,--,--,342.7,192.4,100.0,200,ONNX Runtime
+S4D,ST Edge AI,INT8,555.6,--,--,86.0,145.1,100.0,200,ONNX Runtime
+TinyHAR,ST Edge AI,INT8,494.4,--,--,617.8,216.3,100.0,100,ONNX Runtime
+CNN-HAR,ST Edge AI,INT8,778.7,--,--,110.8,264.5,100.0,100,ONNX Runtime
+Triple-Cross-Attn,ST Edge AI,INT8,900.2,--,--,437.7,471.0,100.0,100,ONNX Runtime

@@ -1,0 +1,10 @@
+group,contrast,seeds,mean,ci_lo,ci_hi,won,n,wilcoxon_p
+Memory (any) vs none,RecurrenceNet − no memory,3 seeds,6.10,3.00,9.19,10,10,0.002
+Memory (any) vs none,S4D − no memory,3 seeds,5.20,1.88,8.52,10,10,0.002
+Memory type (vs S4D),RecurrenceNet − S4D,3 seeds,0.90,-0.71,2.50,7,10,0.193
+Window statistics,statistics only − no memory,3 seeds,4.24,-0.03,8.50,8,10,0.014
+Window statistics,RN + statistics − RecurrenceNet,3 seeds,2.61,-2.21,7.42,6,10,0.193
+Laws (lagged second-order),laws only − no memory,3 seeds,5.52,2.44,8.60,10,10,0.002
+Laws (lagged second-order),RILA-Net − RecurrenceNet,3 seeds,2.32,0.24,4.40,8,10,0.027
+Laws (lagged second-order),RILA-Net − RN + statistics,3 seeds,-0.29,-3.74,3.17,7,10,0.322
+Sensor grouping,"laws only − laws, random channel groups",1 seed,-0.41,-1.53,0.71,3,10,0.312
