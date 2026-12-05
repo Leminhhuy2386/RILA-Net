@@ -1,4 +1,4 @@
-# RILA-Net: Window-Level Sensor Laws in a Causal Recurrence Network for Activity Recognition on Microcontrollers
+# RILA-Net: Closed-Form Window Dynamics Fused with Causal Recurrence for Microcontroller Activity Recognition
 
 **Authors:** Hoale Duc¹, Minhhuy Le¹,²\*
 ¹ Intelligent Communication System Laboratory (ICSLab), Phenikaa School of Engineering, Phenikaa University, Hanoi 12116, Vietnam
